@@ -97,8 +97,8 @@ export const api = {
     listarPorData: (data) => request(`/api/sessoes?data=${data}`),
     listarAssentos: (id) => request(`/api/sessoes/${id}/assentos`),
     buscarPorId: (id) => request(`/api/sessoes/${id}`),
-    criar: (sessoes) => request("/api/sessoes", {method: "POST", body: JSON.stringify(sessoes)}),
-    deletar: (id) => request(`/api/sessoes/${id}`, {method: "DELETE"}),
+    Criar: (sessoes) => request("/api/sessoes", {method: "POST", body: JSON.stringify(sessoes)}),
+    Deletar: (id) => request(`/api/sessoes/${id}`, {method: "DELETE"}),
    },
 
 
