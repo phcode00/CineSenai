@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { api } from "../services/api"; // O ".." antes da barra é pra voltar nas pastas
 import { Link, useNavigate, useSearchParams } from "react-router-dom";
-import { formatarData, formatarHora, formatarPreco } from "../Utils/formatar"
+import { formatarData, formatarHora, formatarPreco } from "../utils/formatar"
 import "./Sessoes.css"
 // Components
 export const Sessoes = () => {

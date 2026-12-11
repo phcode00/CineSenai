@@ -97,8 +97,8 @@ export const api = {
     listarPorData: (data) => request(`/api/sessoes?data=${data}`),
     listarAssentos: (id) => request(`/api/sessoes/${id}/assentos`),
     buscarPorId: (id) => request(`/api/sessoes/${id}`),
-    Criar: (sessoes) => request("/api/sessoes", {method: "POST", body: JSON.stringify(sessoes)}),
-    Deletar: (id) => request(`/api/sessoes/${id}`, {method: "DELETE"}),
+    criar: (filme) => request("/api/sessoes", {method: "POST", body: JSON.stringify(filme)}),
+    deletar: (id) => request(`/api/sessoes/${id}`, {method: "DELETE"}),
    },
 
 
@@ -116,6 +116,6 @@ export const api = {
    reservas: {
     listarMinhas: () => request("/api/reservas/minhas"),
     cancelar: (id) => request(`/api/reservas/${id}`, {method: "DELETE"}),
-    criar: (sessaoId, asssentoIds) => request(`/api/reservas`, {method: "POST", body: JSON.stringify(sessaoId, asssentoIds)}),
+    criar: (sessaoId, assentoIds) => request(`/api/reservas`, {method: "POST", body: JSON.stringify({sessaoId, assentoIds})}),
    },
 };

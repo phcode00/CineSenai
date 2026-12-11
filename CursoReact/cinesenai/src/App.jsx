@@ -7,6 +7,8 @@ import Login from "./pages/Login";
 import Sessoes from "./pages/Sessoes";
 import { AuthProvider } from "./context/AuthContext";
 import { ProtectedRoute } from "./components/ProtectedRoute";
+import ReservaAssentos from "./pages/ReservaAssentos";
+import MinhasReservas from './pages/MinhasReservas';
 //  O BrowserRouter sempre tem que esta no topo porque ele controla qual pagina entra e sai
 function App() {
   return (
@@ -21,7 +23,7 @@ function App() {
             path="/minhas-reservas"
             element={
               <ProtectedRoute>
-                <h1 className="container">Em breve</h1>
+                <MinhasReservas />
               </ProtectedRoute>
             }
           />
@@ -30,6 +32,14 @@ function App() {
             element={
               <ProtectedRoute somenteAdmin>
                 <h1 className="container">Em breve</h1>
+              </ProtectedRoute>
+            }
+          />
+          <Route
+            path="/reservas/nova/:sessaoId"
+            element={
+              <ProtectedRoute>
+                <ReservaAssentos />
               </ProtectedRoute>
             }
           />
